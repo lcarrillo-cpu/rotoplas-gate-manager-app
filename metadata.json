@@ -1,0 +1,6 @@
+{
+  "name": "Rotoplas L-Gate Manager",
+  "description": "Sistema de gestión de proyectos basado en L-gates (L0 a L5) con Kanban, Gantt, control de recursos y RBAC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
